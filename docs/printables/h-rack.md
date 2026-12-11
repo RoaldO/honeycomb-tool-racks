@@ -60,3 +60,6 @@ bed as they are.
 ## Design
 
 Modelled in build123d (Python). There is also a matching plier bin in the same style.
+
+Want another size or cell size? The models are parametric (build123d, Python). Source,
+tests and instructions: https://github.com/RoaldO/honeycomb-tool-racks

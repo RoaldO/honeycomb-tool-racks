@@ -62,3 +62,6 @@ All files are already in print orientation: put them on the bed as they are.
 ## Design
 
 Modelled in build123d (Python), part of a set of honeycomb Gridfinity tool racks.
+
+Want another size, or room for different pliers? The model is parametric (build123d,
+Python). Source, tests and instructions: https://github.com/RoaldO/honeycomb-tool-racks
